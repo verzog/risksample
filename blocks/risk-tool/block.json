@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/block.json",
+	"apiVersion": 3,
+	"name": "rpt/risk-tool",
+	"version": "0.1.0",
+	"title": "Risk Prediction Tool",
+	"category": "widgets",
+	"icon": "heart",
+	"description": "A step-by-step skin-cancer risk self-assessment with an instant Low/Medium/High result.",
+	"keywords": [ "risk", "skin cancer", "quiz", "assessment", "melanoma" ],
+	"textdomain": "risk-prediction-tool",
+	"attributes": {
+		"heading": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "rpt-style",
+	"viewScript": "rpt-view",
+	"render": "file:./render.php"
+}
