@@ -53,7 +53,7 @@ class Rpt_Shortcode {
 		$rpt_heading   = '' !== $atts['heading']
 			? $atts['heading']
 			: __( 'What is your risk of developing skin cancer?', 'risk-prediction-tool' );
-		$rpt_intro = Rpt_Settings::get( 'intro' );
+		$rpt_intro     = Rpt_Settings::get( 'intro' );
 		if ( '' === $rpt_intro ) {
 			$rpt_intro = __( 'Answer 10 quick questions about your skin, sun history and family. It takes about a minute and nothing is stored.', 'risk-prediction-tool' );
 		}

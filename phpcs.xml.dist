@@ -36,6 +36,8 @@
                 <element value="rpt"/>
             </property>
         </properties>
+        <!-- "rpt" is this plugin's established prefix; it is unique within the plugin. -->
+        <exclude name="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed"/>
     </rule>
 
     <!-- WordPress requires block script asset files to be named <script>.asset.php. -->

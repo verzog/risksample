@@ -80,7 +80,7 @@ class Test_Rpt_Questions extends Rpt_Test_Case {
 			'excisions' => 2,
 			'melanoma'  => 1,
 		];
-		$score = Rpt_Questions::score( $answers );
+		$score   = Rpt_Questions::score( $answers );
 		$this->assertSame( 0, $score );
 		$this->assertSame( 'low', Rpt_Questions::band_for( $score ) );
 	}
@@ -103,7 +103,7 @@ class Test_Rpt_Questions extends Rpt_Test_Case {
 			'excisions' => 0,
 			'melanoma'  => 0,
 		];
-		$score = Rpt_Questions::score( $answers );
+		$score   = Rpt_Questions::score( $answers );
 		$this->assertSame( Rpt_Questions::max_score(), $score );
 		$this->assertGreaterThanOrEqual( 9, $score );
 		$this->assertSame( 'high', Rpt_Questions::band_for( $score ) );
@@ -138,7 +138,15 @@ class Test_Rpt_Questions extends Rpt_Test_Case {
 	 */
 	public function test_score_ignores_bad_answers(): void {
 		$this->assertSame( 0, Rpt_Questions::score( [] ) );
-		$this->assertSame( 2, Rpt_Questions::score( [ 'age' => 0, 'melanoma' => 99 ] ) );
+		$this->assertSame(
+			2,
+			Rpt_Questions::score(
+				[
+					'age'      => 0,
+					'melanoma' => 99,
+				]
+			)
+		);
 	}
 
 	/**

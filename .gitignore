@@ -3,3 +3,4 @@
 /*.zip
 /tests/wp-tests-config.php
 /.phpunit.result.cache
+/composer.lock

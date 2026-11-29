@@ -86,8 +86,8 @@ $rpt_faq = [
 ];
 
 $rpt_schema = [
-	'@context'  => 'https://schema.org',
-	'@type'     => 'FAQPage',
+	'@context'   => 'https://schema.org',
+	'@type'      => 'FAQPage',
 	'mainEntity' => array_map(
 		static function ( $item ) {
 			return [
