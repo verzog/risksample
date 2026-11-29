@@ -402,6 +402,18 @@
 	margin: 0 0 0.5rem;
 }
 
+.rpt-band--low .rpt-band-chip {
+	background: var(--rpt-low);
+}
+
+.rpt-band--medium .rpt-band-chip {
+	background: var(--rpt-med);
+}
+
+.rpt-band--high .rpt-band-chip {
+	background: var(--rpt-high);
+}
+
 .rpt-band-do {
 	margin: 0 0 0.4rem;
 	font-weight: 700;
