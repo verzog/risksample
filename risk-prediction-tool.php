@@ -18,7 +18,7 @@
  * Plugin Name:       Risk Prediction Tool
  * Plugin URI:        https://github.com/verzog/risksample
  * Description:       A step-by-step skin-cancer risk self-assessment with an instant Low/Medium/High result. Server-rendered and schema-marked for SEO and answer engines; shortcode and block.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            Vernon Spain
@@ -33,7 +33,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RPT_VERSION', '0.1.0' );
+define( 'RPT_VERSION', '0.1.1' );
 define( 'RPT_FILE', __FILE__ );
 define( 'RPT_DIR', __DIR__ );
 

@@ -335,7 +335,7 @@ class Rpt_Questions {
 		return [
 			'questions'    => $questions,
 			'bands'        => $bands,
-			'directoryUrl' => Rpt_Settings::get( 'directory_url' ),
+			'directoryUrl' => Rpt_Settings::directory_url(),
 			'i18n'         => [
 				// translators: %1$d is the current question number, %2$d is the total number of questions.
 				'step'       => __( 'Question %1$d of %2$d', 'risk-prediction-tool' ),
