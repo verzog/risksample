@@ -4,7 +4,7 @@ Tags: skin cancer, melanoma, risk, quiz, health
 Requires at least: 6.6
 Tested up to: 6.7
 Requires PHP: 8.1
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -25,7 +25,7 @@ them.
 * **Shortcode:** `[risk_prediction_tool]`
 * **Block:** "Risk Prediction Tool"
 * The quiz runs entirely in the browser; no answers are stored or sent anywhere.
-* Optional "Find a doctor" link shown with the result (Settings > Risk Prediction Tool).
+* Optional "Find a doctor" link shown with the result (Settings > Risk Prediction Tool). If left blank, the Locate a Doctor plugin's directory page is used automatically when that plugin is installed.
 
 The per-answer scoring is configurable in code and should be confirmed against the
 Skin Cancer College Australasia weightings (QIMR Berghofer melanoma risk model)
@@ -52,6 +52,12 @@ No. It is a general guide based on known risk factors and includes a note to dis
 results with a doctor.
 
 == Changelog ==
+
+= 0.1.1 =
+* The result's "Find a doctor" button now falls back to the Locate a Doctor
+  plugin's directory page (the lad_directory_url option) when no URL is set here,
+  so the two plugins link together with no extra configuration. A new
+  rpt_directory_url filter allows overriding the link (e.g. per region).
 
 = 0.1.0 =
 * Initial scaffold: shortcode, block, settings, server-rendered SEO/AEO content and

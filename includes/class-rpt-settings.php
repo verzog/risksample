@@ -56,6 +56,30 @@ class Rpt_Settings {
 	}
 
 	/**
+	 * The URL the result's "Find a doctor" button points to.
+	 *
+	 * Prefers this plugin's own setting; when that is blank it falls back to the
+	 * Locate a Doctor plugin's directory page (its lad_directory_url option), so the
+	 * two plugins link together with no extra configuration. Returns '' when neither
+	 * is set, which hides the button.
+	 *
+	 * @return string URL, or ''.
+	 */
+	public static function directory_url(): string {
+		$url = self::get( 'directory_url' );
+		if ( '' === $url ) {
+			$lad = get_option( 'lad_directory_url', '' );
+			$url = is_string( $lad ) ? $lad : '';
+		}
+		/**
+		 * Filters the URL the result's "Find a doctor" button links to.
+		 *
+		 * @param string $url The resolved directory URL ( '' hides the button ).
+		 */
+		return (string) apply_filters( 'rpt_directory_url', $url );
+	}
+
+	/**
 	 * Register the settings page and fields.
 	 *
 	 * @return void
@@ -142,7 +166,7 @@ class Rpt_Settings {
 						</th>
 						<td>
 							<input name="<?php echo esc_attr( self::OPTION ); ?>[directory_url]" id="rpt-directory" type="url" class="regular-text" value="<?php echo esc_attr( self::get( 'directory_url' ) ); ?>" placeholder="https://example.org/locate-a-doctor/" />
-							<p class="description"><?php echo esc_html__( 'The result links here so people can find a skin check. Leave blank to hide the button.', 'risk-prediction-tool' ); ?></p>
+							<p class="description"><?php echo esc_html__( 'The result links here so people can find a skin check. Leave blank to use the Locate a Doctor plugin\'s directory page automatically; the button is hidden if neither is set.', 'risk-prediction-tool' ); ?></p>
 						</td>
 					</tr>
 				</table>

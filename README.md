@@ -21,7 +21,7 @@ Plugins → Add New → Upload Plugin.
 | `includes/class-rpt-questions.php` | **Single source of truth**: questions, options, point weights, bands, scoring |
 | `includes/class-rpt-plugin.php` | Registers the block, shortcode, assets and privacy text |
 | `includes/class-rpt-shortcode.php` | `[risk_prediction_tool]` — enqueues assets, renders the template |
-| `includes/class-rpt-settings.php` | Settings (intro text, "Find a doctor" URL) |
+| `includes/class-rpt-settings.php` | Settings (intro text, "Find a doctor" URL); `directory_url()` falls back to Locate a Doctor's `lad_directory_url` |
 | `templates/quiz.php` | Server-rendered markup: hero, quiz container, SEO/AEO content, JSON-LD |
 | `blocks/risk-tool/` | "Risk Prediction Tool" block (wraps the shortcode) |
 | `assets/js/risk-prediction-tool.js` | Front-end quiz (plain JS, reads `window.rptData`) |
